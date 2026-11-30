@@ -1,47 +1,265 @@
 {
  "date": "2026-11-30",
- "period": {"from": "2026-11-23", "to": "2026-11-29"},
+ "period": {
+  "from": "2026-11-23",
+  "to": "2026-11-29"
+ },
  "official": [
-  {"headline": "Минфин ОАЭ впервые разместил цифровые казначейские облигации в дирхамах на 180 млн AED", "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/", "source": "Ministry of Finance UAE", "date": "2026-11-27", "topic": "Банковское право"}
+  {
+   "headline": "Минфин ОАЭ впервые разместил цифровые казначейские облигации в дирхамах на 180 млн AED",
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+   "source": "Ministry of Finance UAE",
+   "date": "2026-11-27",
+   "topic": "Банковское право"
+  }
  ],
  "media": [
-  {"headline": "Новый федеральный декрет-закон о финансовых свободных зонах облегчил работу на материке", "url": "https://www.thenationalnews.com/business/economy/2026/11/29/uae-eases-rules-for-financial-free-zones-to-do-business-on-mainland/", "source": "The National", "date": "2026-11-29", "topic": "Законодательство"},
-  {"headline": "Катар запустил Wealth Hub для привлечения состоятельных лиц и семейных офисов", "url": "https://www.arabianbusiness.com/finance/qatar-launches-wealth-hub", "source": "Arabian Business", "date": "2026-11-29", "topic": "Инвестиции"},
-  {"headline": "E-invoicing в ОАЭ: заменяет ли TRN налоговой группы TIN участников", "url": "https://gulfnews.com/business/tax-news/uae-e-invoicing-does-a-group-trn-replace-subsidiaries-tins-what-rules-reveal-1.500762240", "source": "Gulf News", "date": "2026-11-27", "topic": "Налоги"},
-  {"headline": "Кувейт декрет-законом присоединился к соглашению GCC об акцизном налоге и порядку его изменения", "url": "https://www.lexisnexis.com/blogs/ae-legal/b/insights/posts/kuwait-decree-law-adopts-gcc-selective-tax-agreement-amendment-framework", "source": "LexisNexis Middle East", "date": "2026-11-27", "topic": "Налоги"},
-  {"headline": "Eversheds Sutherland консультировала банки по финансированию CEER на 2,6 млрд риялов", "url": "https://legalcommunitymena.com/eversheds-sutherland-with-banks-on-sar-2-6-billion-agreement-with-ceer/", "source": "Legal Community MENA", "date": "2026-11-27", "topic": "Банковское право"},
-  {"headline": "Dubai Islamic Bank покупает Emirates Islamic: образуется банк с активами 585 млрд AED", "url": "https://www.thenationalnews.com/business/banking/2026/11/25/dubai-islamic-bank-to-acquire-emirates-islamic-to-form-dh585bn-major/", "source": "The National", "date": "2026-11-25", "topic": "M&A"},
-  {"headline": "Саудовский минимальный налог 15% может урезать льготы для групп из ОАЭ", "url": "https://gulfnews.com/business/tax-news/saudi-arabias-15-tax-can-trim-tax-breaks-for-uae-multinational-companies-1.500759561", "source": "Gulf News", "date": "2026-11-25", "topic": "Налоги"},
-  {"headline": "Clifford Chance консультировала кредиторов по финансированию проекта Taweelah C", "url": "https://legalcommunitymena.com/clifford-chance-advises-lenders-on-financing-for-taweelah-c-project/", "source": "Legal Community MENA", "date": "2026-11-25", "topic": "Банковское право"},
-  {"headline": "Корпоративный налог ОАЭ: чем свободная зона отличается от «назначенной зоны»", "url": "https://www.thenationalnews.com/business/money/2026/11/24/uae-corporate-tax-why-knowing-your-free-zone-from-your-designated-zone-matters/", "source": "The National", "date": "2026-11-24", "topic": "Налоги"},
-  {"headline": "Новый международный финансовый центр Омана зарегистрировал первые компании", "url": "https://www.thenationalnews.com/business/economy/2026/11/24/omans-new-financial-centre-registers-first-companies-as-it-prepares-to-open/", "source": "The National", "date": "2026-11-24", "topic": "Инвестиции"},
-  {"headline": "Саудовская Аравия ужесточила квоты найма граждан в финансовом секторе к маю", "url": "https://www.thenationalnews.com/business/economy/2026/11/23/saudi-arabia-tightens-rules-to-boost-employment-of-citizens-in-finance-jobs-by-may/", "source": "The National", "date": "2026-11-23", "topic": "Трудовое право"},
-  {"headline": "Катар и Канада готовят соглашение о защите инвестиций", "url": "https://www.arabianbusiness.com/politics/qatar-and-canada-set-to-sign-investment-protection-deal", "source": "Arabian Business", "date": "2026-11-23", "topic": "Инвестиции"}
+  {
+   "headline": "Новый федеральный декрет-закон о финансовых свободных зонах облегчил работу на материке",
+   "url": "https://www.thenationalnews.com/business/economy/2026/11/29/uae-eases-rules-for-financial-free-zones-to-do-business-on-mainland/",
+   "source": "The National",
+   "date": "2026-11-29",
+   "topic": "Законодательство"
+  },
+  {
+   "headline": "Катар запустил Wealth Hub для привлечения состоятельных лиц и семейных офисов",
+   "url": "https://www.arabianbusiness.com/finance/qatar-launches-wealth-hub",
+   "source": "Arabian Business",
+   "date": "2026-11-29",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "E-invoicing в ОАЭ: заменяет ли TRN налоговой группы TIN участников",
+   "url": "https://gulfnews.com/business/tax-news/uae-e-invoicing-does-a-group-trn-replace-subsidiaries-tins-what-rules-reveal-1.500762240",
+   "source": "Gulf News",
+   "date": "2026-11-27",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Кувейт декрет-законом присоединился к соглашению GCC об акцизном налоге и порядку его изменения",
+   "url": "https://www.lexisnexis.com/blogs/ae-legal/b/insights/posts/kuwait-decree-law-adopts-gcc-selective-tax-agreement-amendment-framework",
+   "source": "LexisNexis Middle East",
+   "date": "2026-11-27",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Eversheds Sutherland консультировала банки по финансированию CEER на 2,6 млрд риялов",
+   "url": "https://legalcommunitymena.com/eversheds-sutherland-with-banks-on-sar-2-6-billion-agreement-with-ceer/",
+   "source": "Legal Community MENA",
+   "date": "2026-11-27",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Египет изменил исполнительный регламент закона об НДС (Декрет № 629/639 от 2026 г.)",
+   "url": "https://www.lexology.com/library/detail.aspx?g=b397d6ec-4205-4b4f-9d6b-e0b2b9b6ea9e",
+   "source": "Lexology — Soliman, Hashish & Partners",
+   "date": "2026-11-26",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Dubai Islamic Bank покупает Emirates Islamic: образуется банк с активами 585 млрд AED",
+   "url": "https://www.thenationalnews.com/business/banking/2026/11/25/dubai-islamic-bank-to-acquire-emirates-islamic-to-form-dh585bn-major/",
+   "source": "The National",
+   "date": "2026-11-25",
+   "topic": "M&A"
+  },
+  {
+   "headline": "Саудовский минимальный налог 15% может урезать льготы для групп из ОАЭ",
+   "url": "https://gulfnews.com/business/tax-news/saudi-arabias-15-tax-can-trim-tax-breaks-for-uae-multinational-companies-1.500759561",
+   "source": "Gulf News",
+   "date": "2026-11-25",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Clifford Chance консультировала кредиторов по финансированию проекта Taweelah C",
+   "url": "https://legalcommunitymena.com/clifford-chance-advises-lenders-on-financing-for-taweelah-c-project/",
+   "source": "Legal Community MENA",
+   "date": "2026-11-25",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Корпоративный налог ОАЭ: чем свободная зона отличается от «назначенной зоны»",
+   "url": "https://www.thenationalnews.com/business/money/2026/11/24/uae-corporate-tax-why-knowing-your-free-zone-from-your-designated-zone-matters/",
+   "source": "The National",
+   "date": "2026-11-24",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Новый международный финансовый центр Омана зарегистрировал первые компании",
+   "url": "https://www.thenationalnews.com/business/economy/2026/11/24/omans-new-financial-centre-registers-first-companies-as-it-prepares-to-open/",
+   "source": "The National",
+   "date": "2026-11-24",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "ADGM-суд подтвердил юрисдикцию по банковскому спору ADCB на 1,22 млрд AED: значение договорной оговорки",
+   "url": "https://www.lexology.com/library/detail.aspx?g=443aa502-5448-469c-b216-24a11b372336",
+   "source": "Lexology — ADG Legal",
+   "date": "2026-11-24",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Египет урегулировал доступ инвесторов к данным о проектах ГЧП (Декрет премьер-министра № 3660)",
+   "url": "https://www.lexology.com/library/detail.aspx?g=a6b85544-7aa9-4983-9ec3-b1b3bbcd89b5",
+   "source": "Lexology — Soliman, Hashish & Partners",
+   "date": "2026-11-24",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "Саудовская Аравия ужесточила квоты найма граждан в финансовом секторе к маю",
+   "url": "https://www.thenationalnews.com/business/economy/2026/11/23/saudi-arabia-tightens-rules-to-boost-employment-of-citizens-in-finance-jobs-by-may/",
+   "source": "The National",
+   "date": "2026-11-23",
+   "topic": "Трудовое право"
+  },
+  {
+   "headline": "Катар и Канада готовят соглашение о защите инвестиций",
+   "url": "https://www.arabianbusiness.com/politics/qatar-and-canada-set-to-sign-investment-protection-deal",
+   "source": "Arabian Business",
+   "date": "2026-11-23",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "Совместные предприятия в Бахрейне, ч. 2: структура и ключевые условия",
+   "url": "https://www.lexology.com/library/detail.aspx?g=f9a56741-2cb9-4b51-ac1d-0875691ee4c3",
+   "source": "Lexology — Charles Russell Speechlys",
+   "date": "2026-11-23",
+   "topic": "Корпоративное право"
+  }
  ],
  "firms": [
-  {"headline": "Обновлённые правила e-invoicing v2.1 от Минфина: код 480 и требования к идентификатору покупателя", "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-e-invoicing-guidelines-v2-1-the-changes-that-matter-for-business", "source": "Alvarez & Marsal", "date": "2026-11-27", "topic": "Налоги"},
-  {"headline": "FTA издала директивы по НДС № 6–8: полная гибель активов, мусатаха, вендинг", "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-fta-issues-three-vat-directives-on-total-loss-assets-musataha-agreements-and-vending-machines", "source": "Alvarez & Marsal", "date": "2026-11-26", "topic": "Налоги"},
-  {"headline": "FTA полностью обновила руководство по налоговым группам для корпоративного налога", "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-corporate-tax-what-the-fta-s-revised-tax-groups-guide-means-for-your-group", "source": "Alvarez & Marsal", "date": "2026-11-26", "topic": "Налоги"},
-  {"headline": "QFMA (Катар) ввела международную лицензию на операции на зарубежных рынках", "url": "https://www.tamimi.com/news/qfma-issues-instructions-on-international-licence-for-dealing-in-international-financial-markets/", "source": "Al Tamimi & Company", "date": "2026-11-26", "topic": "Банковское право"},
-  {"headline": "Новый закон об исполнительном производстве KSA: что меняется для векселей", "url": "https://houranipartners.com/saudi-arabia-enforcement-law-promissory-notes/", "source": "Hourani & Partners", "date": "2026-11-26", "topic": "Законодательство"},
-  {"headline": "Оценка работы совета директоров страховщиков ОАЭ по требованиям ЦБ", "url": "https://www.crowe.com/ae/news/board-assessment-for-uae-insurers", "source": "Crowe UAE", "date": "2026-11-26", "topic": "Корпоративное право"},
-  {"headline": "Latham консультировала Sixth Street по секьюритизации Tasheel Finance на 588 млн долларов", "url": "https://www.lw.com/en/news/2026/11/latham-advises-sixth-street-on-us588-million-revolving-securitization-for-tasheel-finance", "source": "Latham & Watkins", "date": "2026-11-26", "topic": "Банковское право"},
-  {"headline": "Налоги в M&A, ч. 2: налоговые гарантии, механизм цены и взаимодействие с FTA", "url": "https://hadefpartners.com/news-insights/insights/hadef-newsflash-ma-tax-series-part-2-of-3-completion-tax-warranties-and-indemnities-purchase-price-mechanics-and-fta-engagement/", "source": "Hadef & Partners", "date": "2026-11-25", "topic": "M&A"},
-  {"headline": "Выбор площадки для IPO в ОАЭ: ADX, DFM или Nasdaq Dubai", "url": "https://www.crowe.com/ae/news/choosing-the-right-uae-listing-venue", "source": "Crowe UAE", "date": "2026-11-25", "topic": "Инвестиции"},
-  {"headline": "Саудовская Аравия открыла образование для государственно-частного партнёрства", "url": "https://www.pinsentmasons.com/out-law/news/saudi-arabia-new-public-private-partnerships-education", "source": "Pinsent Masons", "date": "2026-11-25", "topic": "Инвестиции"},
-  {"headline": "FTA разъяснила, как проверка поставщиков защищает вычет входного НДС (VATP048)", "url": "https://www.ae.andersen.com/insights/tax-updates/supplier-verificationand-input-vatrecovery%3Awhat-hasthe-ftaclarified%3F", "source": "Andersen UAE", "date": "2026-11-24", "topic": "Налоги"},
-  {"headline": "Руководство ЦБ ОАЭ по ответственному использованию ИИ финансовыми организациями", "url": "https://www.crowe.com/ae/news/ai-governance-in-uae-financial-services", "source": "Crowe UAE", "date": "2026-11-24", "topic": "Банковское право"},
-  {"headline": "FSRA ADGM предлагает включить виртуальные активы в определения финансовых инструментов", "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/11/from-novelty-to-mainstream-fsra-consults-on-further-integrating", "source": "Norton Rose Fulbright", "date": "2026-11-24", "topic": "Банковское право"},
-  {"headline": "Daman покупает 67,5% листинговой Hayah Insurance: IN'P консультирует покупателя", "url": "https://inp.legal/news/ibrahim-n-partners-advises-daman-on-landmark-acquisition-of-675-stake-in-hayah-insurance", "source": "Ibrahim N Partners", "date": "2026-11-24", "topic": "M&A"},
-  {"headline": "Саудовская Аравия вводит внутренний минимальный налог с 2027 года: проект на обсуждении", "url": "https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/saudi-arabias-proposed-introduction-of-a-domestic-minimum-tax-dmt.html", "source": "PwC Middle East", "date": "2026-11-23", "topic": "Налоги"},
-  {"headline": "QFMA (Катар) ввела паспортизацию инвестиционных фондов стран GCC", "url": "https://www.tamimi.com/news/qfma-introduces-fund-passporting-framework-for-gcc-investment-funds/", "source": "Al Tamimi & Company", "date": "2026-11-23", "topic": "Инвестиции"},
-  {"headline": "Катар модернизировал Гражданско-процессуальный и торговый процессуальный закон", "url": "https://www.pinsentmasons.com/out-law/analysis/qatar-modernises-civil-commercial-procedure-law", "source": "Pinsent Masons", "date": "2026-11-23", "topic": "Законодательство"},
-  {"headline": "Трудовое право Катара: 20 лет реформ", "url": "https://www.clydeco.com/en/insights/2026/11/reflecting-on-two-decades-of-employment-law-reform", "source": "Clyde & Co", "date": "2026-11-23", "topic": "Трудовое право"}
+  {
+   "headline": "Обновлённые правила e-invoicing v2.1 от Минфина: код 480 и требования к идентификатору покупателя",
+   "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-e-invoicing-guidelines-v2-1-the-changes-that-matter-for-business",
+   "source": "Alvarez & Marsal",
+   "date": "2026-11-27",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "FTA издала директивы по НДС № 6–8: полная гибель активов, мусатаха, вендинг",
+   "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-fta-issues-three-vat-directives-on-total-loss-assets-musataha-agreements-and-vending-machines",
+   "source": "Alvarez & Marsal",
+   "date": "2026-11-26",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "FTA полностью обновила руководство по налоговым группам для корпоративного налога",
+   "url": "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-corporate-tax-what-the-fta-s-revised-tax-groups-guide-means-for-your-group",
+   "source": "Alvarez & Marsal",
+   "date": "2026-11-26",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "QFMA (Катар) ввела международную лицензию на операции на зарубежных рынках",
+   "url": "https://www.tamimi.com/news/qfma-issues-instructions-on-international-licence-for-dealing-in-international-financial-markets/",
+   "source": "Al Tamimi & Company",
+   "date": "2026-11-26",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Новый закон об исполнительном производстве KSA: что меняется для векселей",
+   "url": "https://houranipartners.com/saudi-arabia-enforcement-law-promissory-notes/",
+   "source": "Hourani & Partners",
+   "date": "2026-11-26",
+   "topic": "Законодательство"
+  },
+  {
+   "headline": "Оценка работы совета директоров страховщиков ОАЭ по требованиям ЦБ",
+   "url": "https://www.crowe.com/ae/news/board-assessment-for-uae-insurers",
+   "source": "Crowe UAE",
+   "date": "2026-11-26",
+   "topic": "Корпоративное право"
+  },
+  {
+   "headline": "Latham консультировала Sixth Street по секьюритизации Tasheel Finance на 588 млн долларов",
+   "url": "https://www.lw.com/en/news/2026/11/latham-advises-sixth-street-on-us588-million-revolving-securitization-for-tasheel-finance",
+   "source": "Latham & Watkins",
+   "date": "2026-11-26",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Налоги в M&A, ч. 2: налоговые гарантии, механизм цены и взаимодействие с FTA",
+   "url": "https://hadefpartners.com/news-insights/insights/hadef-newsflash-ma-tax-series-part-2-of-3-completion-tax-warranties-and-indemnities-purchase-price-mechanics-and-fta-engagement/",
+   "source": "Hadef & Partners",
+   "date": "2026-11-25",
+   "topic": "M&A"
+  },
+  {
+   "headline": "Выбор площадки для IPO в ОАЭ: ADX, DFM или Nasdaq Dubai",
+   "url": "https://www.crowe.com/ae/news/choosing-the-right-uae-listing-venue",
+   "source": "Crowe UAE",
+   "date": "2026-11-25",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "Саудовская Аравия открыла образование для государственно-частного партнёрства",
+   "url": "https://www.pinsentmasons.com/out-law/news/saudi-arabia-new-public-private-partnerships-education",
+   "source": "Pinsent Masons",
+   "date": "2026-11-25",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "FTA разъяснила, как проверка поставщиков защищает вычет входного НДС (VATP048)",
+   "url": "https://www.ae.andersen.com/insights/tax-updates/supplier-verificationand-input-vatrecovery%3Awhat-hasthe-ftaclarified%3F",
+   "source": "Andersen UAE",
+   "date": "2026-11-24",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "Руководство ЦБ ОАЭ по ответственному использованию ИИ финансовыми организациями",
+   "url": "https://www.crowe.com/ae/news/ai-governance-in-uae-financial-services",
+   "source": "Crowe UAE",
+   "date": "2026-11-24",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "FSRA ADGM предлагает включить виртуальные активы в определения финансовых инструментов",
+   "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/11/from-novelty-to-mainstream-fsra-consults-on-further-integrating",
+   "source": "Norton Rose Fulbright",
+   "date": "2026-11-24",
+   "topic": "Банковское право"
+  },
+  {
+   "headline": "Daman покупает 67,5% листинговой Hayah Insurance: IN'P консультирует покупателя",
+   "url": "https://inp.legal/news/ibrahim-n-partners-advises-daman-on-landmark-acquisition-of-675-stake-in-hayah-insurance",
+   "source": "Ibrahim N Partners",
+   "date": "2026-11-24",
+   "topic": "M&A"
+  },
+  {
+   "headline": "Саудовская Аравия вводит внутренний минимальный налог с 2027 года: проект на обсуждении",
+   "url": "https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/saudi-arabias-proposed-introduction-of-a-domestic-minimum-tax-dmt.html",
+   "source": "PwC Middle East",
+   "date": "2026-11-23",
+   "topic": "Налоги"
+  },
+  {
+   "headline": "QFMA (Катар) ввела паспортизацию инвестиционных фондов стран GCC",
+   "url": "https://www.tamimi.com/news/qfma-introduces-fund-passporting-framework-for-gcc-investment-funds/",
+   "source": "Al Tamimi & Company",
+   "date": "2026-11-23",
+   "topic": "Инвестиции"
+  },
+  {
+   "headline": "Катар модернизировал Гражданско-процессуальный и торговый процессуальный закон",
+   "url": "https://www.pinsentmasons.com/out-law/analysis/qatar-modernises-civil-commercial-procedure-law",
+   "source": "Pinsent Masons",
+   "date": "2026-11-23",
+   "topic": "Законодательство"
+  },
+  {
+   "headline": "Трудовое право Катара: 20 лет реформ",
+   "url": "https://www.clydeco.com/en/insights/2026/11/reflecting-on-two-decades-of-employment-law-reform",
+   "source": "Clyde & Co",
+   "date": "2026-11-23",
+   "topic": "Трудовое право"
+  }
  ],
  "new_services": [],
  "notes": [
-  "Lexology и Mondaq (Legal 500 Intelligence): в Chrome пользователь не авторизован (показана кнопка входа) — источники пропущены.",
-  "Не прочитаны технически: VATupdate (запрос разрешения в Chrome без ответа, WebFetch отклонён), Orbitax (WebFetch отклонён), Deloitte tax@hand (страница рендерится скриптом, UAE-раздел не найден), Thomson Reuters Insight MENA (запрос разрешения в Chrome без ответа; через WebFetch — новейшая публикация от 29 октября).",
+  "Повторная проверка 30 ноября: Lexology прочитан (вход выполнен), добавлено 4 публикации; VATupdate прочитан — 9 публикаций за период, все дублируют уже включённые материалы (e-invoicing v2.1, директивы FTA по НДС, проверка поставщиков, TRN налоговых групп); Thomson Reuters Insight MENA прочитан — новых публикаций нет (последняя от 29 октября).",
+  "Mondaq (Legal 500 Intelligence): при основном запуске пользователь не был авторизован — источник пропущен.",
+  "Не прочитаны технически: Orbitax (WebFetch отклонён), Deloitte tax@hand (страница рендерится скриптом, UAE-раздел не найден).",
   "Разделы услуг: это первый запуск, базовые снимки услуг записаны для всех 36 фирм; новые услуги начнут отслеживаться со следующего выпуска.",
   "Без публикаций по теме за период: FTA (последняя новость 22 ноября), UAE Legislation (новые акты датированы сентябрём–октябрём), Khaleej Times (только дубли), Gulf Business (раздел legal не работает, остальное — дубли), Galadari, BSA, Afridi & Angell, Eptalex, MMJS, Cragus, KPMG, Deloitte, EY, Dhruva, A&O Shearman, Clifford Chance, Linklaters, Dentons, Eversheds, Trowers, DLA Piper, Freshfields."
  ]
