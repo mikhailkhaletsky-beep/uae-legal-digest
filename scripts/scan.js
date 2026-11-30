@@ -4,7 +4,7 @@
 //                site footers listing Dubai offices add noise, so keep it high)
 //   startPath:   optional news-listing path, e.g. '/news-insights/insights/'
 // Edit FROM/TO for the period. Returns "MM-DD | MEn | title | path" lines.
-const FROM='2026-11-16', TO='2026-11-22';
+const FROM='2026-11-23', TO='2026-11-29';
 async function scan(NEED_ME=0, START=null){
   const inRange=d=>d&&d>=FROM&&d<=TO;
   const ME=/\b(UAE|U\.A\.E|Dubai|Abu Dhabi|Saudi|KSA|Middle East|GCC|Qatar|Bahrain|Oman|Kuwait|Egypt|DIFC|ADGM|MENA|Emirati)\b/g;

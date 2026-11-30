@@ -59,8 +59,8 @@
       "slug": "gulfbusiness",
       "name": "Gulf Business",
       "url": "https://gulfbusiness.com",
-      "news_url": "https://gulfbusiness.com/section/legal",
-      "note": "section/legal not updated since 2025 — low value"
+      "news_url": "https://gulfbusiness.com/en/newsfeed/",
+      "note": "section/legal now 404; use /en/newsfeed/ and read article dates"
     },
     {
       "slug": "legalcommunitymena",
@@ -125,21 +125,21 @@
       "name": "Al Tamimi & Company",
       "url": "https://www.tamimi.com",
       "news_url": "https://www.tamimi.com/news/",
-      "services_url": null
+      "services_url": "https://www.tamimi.com/client-services/practices/"
     },
     {
       "slug": "hadef",
       "name": "Hadef & Partners",
       "url": "https://www.hadefpartners.com",
       "news_url": "https://hadefpartners.com/news-insights/insights/",
-      "services_url": null
+      "services_url": "https://hadefpartners.com/expertise/"
     },
     {
       "slug": "habib-al-mulla",
       "name": "Habib Al Mulla & Partners",
       "url": "https://habibalmulla.com",
       "news_url": "https://habibalmulla.com/latest-insights/",
-      "services_url": null,
+      "services_url": "https://habibalmulla.com/expertise/areas-of-practice/",
       "wordpress": true
     },
     {
@@ -147,7 +147,7 @@
       "name": "Hourani & Partners",
       "url": "https://houranipartners.com",
       "news_url": "https://houranipartners.com/",
-      "services_url": null,
+      "services_url": "https://houranipartners.com/practice-areas/",
       "note": "www. subdomain does not load; WordPress",
       "wordpress": true
     },
@@ -156,58 +156,58 @@
       "name": "Galadari",
       "url": "https://www.galadarilaw.com",
       "news_url": "https://galadarilaw.com/publications/",
-      "services_url": null
+      "services_url": "https://galadarilaw.com/practices/"
     },
     {
       "slug": "bsa",
       "name": "BSA Law",
       "url": "https://bsalaw.com",
       "news_url": "https://bsalaw.com/insights/",
-      "services_url": null
+      "services_url": "https://bsalaw.com/"
     },
     {
       "slug": "afridi-angell",
       "name": "Afridi & Angell",
       "url": "https://www.afridi-angell.com",
       "news_url": "https://afridi-angell.com/knowledge/",
-      "services_url": null
+      "services_url": "https://afridi-angell.com/expertise/"
     },
     {
       "slug": "inp",
       "name": "Ibrahim N Partners",
       "url": "https://inp.legal",
       "news_url": "https://inp.legal/news-updates",
-      "services_url": null
+      "services_url": "https://inp.legal/practice-area"
     },
     {
       "slug": "eptalex",
       "name": "Eptalex",
       "url": "https://www.eptalex.com",
       "news_url": "https://uae.eptalex.com/all-publications",
-      "services_url": null
+      "services_url": "https://uae.eptalex.com/expertise"
     },
     {
       "slug": "aoshearman",
       "name": "A&O Shearman",
       "url": "https://www.aoshearman.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.aoshearman.com/en/global-coverage/middle-east",
+      "services_url": "https://www.aoshearman.com/en/expertise",
       "region_filter": "Middle East"
     },
     {
       "slug": "cliffordchance",
       "name": "Clifford Chance",
       "url": "https://www.cliffordchance.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.cliffordchance.com/people_and_places/places/middle_east.html",
+      "services_url": "https://www.cliffordchance.com/expertise.html",
       "region_filter": "Middle East"
     },
     {
       "slug": "latham",
       "name": "Latham & Watkins",
       "url": "https://www.lw.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.lw.com/en/offices/dubai",
+      "services_url": "https://www.lw.com/en/capabilities",
       "region_filter": "Middle East"
     },
     {
@@ -215,139 +215,139 @@
       "name": "Clyde & Co",
       "url": "https://www.clydeco.com",
       "news_url": "https://www.clydeco.com/en/insights",
-      "services_url": null,
+      "services_url": "https://www.clydeco.com/en/expertise/services/",
       "region_filter": "Middle East"
     },
     {
       "slug": "bakermckenzie",
       "name": "Baker McKenzie",
       "url": "https://www.bakermckenzie.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.bakermckenzie.com/en/locations/emea/united-arab-emirates",
+      "services_url": "https://www.bakermckenzie.com/en",
       "region_filter": "Middle East"
     },
     {
       "slug": "dlapiper",
       "name": "DLA Piper Middle East",
       "url": "https://www.dlapiper.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.dlapiper.com/en/news",
+      "services_url": "https://www.dlapiper.com/en/capabilities",
       "region_filter": "Middle East"
     },
     {
       "slug": "linklaters",
       "name": "Linklaters",
       "url": "https://www.linklaters.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.linklaters.com/insights/publications/middle-east-links/landing-page",
+      "services_url": "https://www.linklaters.com/services",
       "region_filter": "Middle East"
     },
     {
       "slug": "freshfields",
       "name": "Freshfields",
       "url": "https://www.freshfields.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.freshfields.com/en/our-thinking/news/news-search",
+      "services_url": "https://www.freshfields.com/en/capabilities",
       "region_filter": "Middle East"
     },
     {
       "slug": "whitecase",
       "name": "White & Case",
       "url": "https://www.whitecase.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.whitecase.com/law/middle-east/uae",
+      "services_url": "https://www.whitecase.com/law",
       "region_filter": "Middle East"
     },
     {
       "slug": "dentons",
       "name": "Dentons",
       "url": "https://www.dentons.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.dentons.com/en/global-presence/middle-east",
+      "services_url": "https://www.dentons.com/en/find-your-dentons-team/practices",
       "region_filter": "Middle East"
     },
     {
       "slug": "nortonrose",
       "name": "Norton Rose Fulbright",
       "url": "https://www.nortonrosefulbright.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.nortonrosefulbright.com/en/insights/publications",
+      "services_url": "https://www.nortonrosefulbright.com/en/services",
       "region_filter": "Middle East"
     },
     {
       "slug": "pinsentmasons",
       "name": "Pinsent Masons",
       "url": "https://www.pinsentmasons.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.pinsentmasons.com/out-law",
+      "services_url": "https://www.pinsentmasons.com/what-we-do",
       "region_filter": "Middle East"
     },
     {
       "slug": "eversheds",
       "name": "Eversheds Sutherland",
       "url": "https://www.eversheds-sutherland.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.eversheds-sutherland.com/en/united-arab-emirates/resources/insights",
+      "services_url": "https://www.eversheds-sutherland.com/en/united-arab-emirates",
       "region_filter": "Middle East"
     },
     {
       "slug": "trowers",
       "name": "Trowers & Hamlins",
       "url": "https://www.trowers.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.trowers.com/locations/dubai",
+      "services_url": "https://www.trowers.com/services",
       "region_filter": "Middle East"
     },
     {
       "slug": "gibsondunn",
       "name": "Gibson, Dunn & Crutcher",
       "url": "https://www.gibsondunn.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.gibsondunn.com/wp-json/wp/v2/posts",
+      "services_url": "https://www.gibsondunn.com/capabilities/",
       "region_filter": "Middle East"
     },
     {
       "slug": "deloitte-me",
       "name": "Deloitte Middle East",
       "url": "https://www.deloitte.com/middle-east/en.html",
-      "news_url": null,
-      "services_url": null
+      "news_url": "https://www.deloitte.com/middle-east/en/about/recognition/news.html",
+      "services_url": "https://www.deloitte.com/middle-east/en/services.html"
     },
     {
       "slug": "pwc-me",
       "name": "PwC Middle East",
       "url": "https://www.pwc.com/m1/en.html",
       "news_url": "https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts.html",
-      "services_url": null
+      "services_url": "https://www.pwc.com/m1/en/services.html"
     },
     {
       "slug": "ey-uae",
       "name": "EY UAE",
       "url": "https://www.ey.com/en_ae",
-      "news_url": null,
-      "services_url": null
+      "news_url": "https://www.ey.com/en_ae/newsroom",
+      "services_url": "https://www.ey.com/en_ae/services"
     },
     {
       "slug": "kpmg-lg",
       "name": "KPMG Lower Gulf",
       "url": "https://kpmg.com/ae/en/home.html",
       "news_url": "https://kpmg.com/ae/en/home/services/tax/kpmg-tax-news.html",
-      "services_url": null
+      "services_url": "https://kpmg.com/ae/en/services.html"
     },
     {
       "slug": "alvarez-marsal",
       "name": "Alvarez & Marsal",
       "url": "https://www.alvarezandmarsal.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://www.alvarezandmarsal.com/insights",
+      "services_url": "https://www.alvarezandmarsal.com/expertise",
       "region_filter": "Middle East"
     },
     {
       "slug": "dhruva-ryan",
       "name": "Dhruva / Ryan Middle East",
       "url": "https://dhruvaadvisors.com",
-      "news_url": null,
-      "services_url": null,
+      "news_url": "https://dhruvaconsultants.com/knowledge-centre/",
+      "services_url": "https://dhruvaconsultants.com/expertise/",
       "note": "dhruvaadvisors.com is the India site with no dates; find the Middle East (Ryan) listing"
     },
     {
@@ -355,42 +355,42 @@
       "name": "Andersen UAE",
       "url": "https://www.ae.andersen.com",
       "news_url": "https://www.ae.andersen.com/insights/tax-updates",
-      "services_url": null
+      "services_url": "https://www.ae.andersen.com/services/"
     },
     {
       "slug": "crowe-uae",
       "name": "Crowe UAE",
       "url": "https://www.crowe.com/ae",
-      "news_url": null,
-      "services_url": null
+      "news_url": "https://www.crowe.com/ae/news",
+      "services_url": "https://www.crowe.com/ae/services"
     },
     {
       "slug": "grantthornton-uae",
       "name": "Grant Thornton UAE",
       "url": "https://www.grantthornton.ae",
       "news_url": "https://www.grantthornton.ae/insights/",
-      "services_url": null
+      "services_url": "https://www.grantthornton.ae/services/"
     },
     {
       "slug": "mmjs",
       "name": "MMJS Consulting",
       "url": "https://www.mmjs.co",
       "news_url": "https://mmjs.co/insights",
-      "services_url": null
+      "services_url": "https://mmjs.co/services/uae"
     },
     {
       "slug": "cragus",
       "name": "Cragus Group",
       "url": "https://www.cragus.com",
-      "news_url": null,
-      "services_url": null
+      "news_url": "https://www.cragus.com/press.php",
+      "services_url": "https://www.cragus.com/"
     },
     {
       "slug": "willow",
       "name": "Willow Tax & Legal",
       "url": "https://willow.law",
       "news_url": "https://willow.law/",
-      "services_url": null,
+      "services_url": "https://willow.law/services/",
       "wordpress": true
     }
   ]
