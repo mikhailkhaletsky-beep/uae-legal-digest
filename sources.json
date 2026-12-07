@@ -53,7 +53,7 @@
       "name": "Arabian Business",
       "url": "https://www.arabianbusiness.com",
       "news_url": "https://www.arabianbusiness.com/tags/uae-tax",
-      "note": "tag pages and sitemaps lag; often nothing fresh"
+      "note": "tag page stale; homepage links (finance/, banking/) give fresh items; read datePublished"
     },
     {
       "slug": "gulfbusiness",
@@ -109,7 +109,7 @@
       "name": "Orbitax Tax News",
       "url": "https://orbitax.com",
       "news_url": "https://orbitax.com/news/country?tag=Untd+A+Emirates",
-      "note": "WebFetch fails; use Chrome"
+      "note": "WebFetch fails; Chrome works: listing shows titles and dates"
     },
     {
       "slug": "taxathand",
@@ -214,9 +214,10 @@
       "slug": "clydeco",
       "name": "Clyde & Co",
       "url": "https://www.clydeco.com",
-      "news_url": "https://www.clydeco.com/en/insights",
+      "news_url": "https://www.clydeco.com/en/locations/middle-east",
       "services_url": "https://www.clydeco.com/en/expertise/services/",
-      "region_filter": "Middle East"
+      "region_filter": "Middle East",
+      "note": "/en/insights is global; ME location page lists regional insights with dates"
     },
     {
       "slug": "bakermckenzie",
@@ -272,7 +273,8 @@
       "url": "https://www.nortonrosefulbright.com",
       "news_url": "https://www.nortonrosefulbright.com/en/insights/publications",
       "services_url": "https://www.nortonrosefulbright.com/en/services",
-      "region_filter": "Middle East"
+      "region_filter": "Middle East",
+      "note": "Publications list is rendered by a search script; /en/sitemap.xml lists publications/2026/MM/ URLs (filter by ME mentions)"
     },
     {
       "slug": "pinsentmasons",
@@ -280,7 +282,8 @@
       "url": "https://www.pinsentmasons.com",
       "news_url": "https://www.pinsentmasons.com/out-law",
       "services_url": "https://www.pinsentmasons.com/what-we-do",
-      "region_filter": "Middle East"
+      "region_filter": "Middle East",
+      "note": "Out-Law and what-we-do pages hung in Chrome on 7 Dec 2026"
     },
     {
       "slug": "eversheds",
@@ -288,7 +291,8 @@
       "url": "https://www.eversheds-sutherland.com",
       "news_url": "https://www.eversheds-sutherland.com/en/united-arab-emirates/resources/insights",
       "services_url": "https://www.eversheds-sutherland.com/en/united-arab-emirates",
-      "region_filter": "Middle East"
+      "region_filter": "Middle East",
+      "note": "insights listing shows dates in page text"
     },
     {
       "slug": "trowers",
