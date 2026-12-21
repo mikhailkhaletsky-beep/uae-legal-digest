@@ -115,8 +115,8 @@
       "slug": "taxathand",
       "name": "Deloitte tax@hand",
       "url": "https://www.taxathand.com",
-      "news_url": null,
-      "note": "world-news/United-Arab-Emirates gives an error page; find the right UAE listing"
+      "news_url": "https://www.taxathand.com/search-results?CountryIds=50",
+      "note": "UAE listing = search-results?CountryIds=50 (linked from homepage \"View all United Arab Emirates news\")"
     }
   ],
   "firms": [
@@ -314,8 +314,9 @@
       "slug": "deloitte-me",
       "name": "Deloitte Middle East",
       "url": "https://www.deloitte.com/middle-east/en.html",
-      "news_url": "https://www.deloitte.com/middle-east/en/about/recognition/news.html",
-      "services_url": "https://www.deloitte.com/middle-east/en/services.html"
+      "news_url": "https://www.deloitte.com/middle-east/en/about/press-room.html",
+      "services_url": "https://www.deloitte.com/middle-east/en/services.html",
+      "note": "recognition/news.html redirects to press-room; mostly self-promotion"
     },
     {
       "slug": "pwc-me",

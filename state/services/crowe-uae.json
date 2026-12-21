@@ -88,10 +88,6 @@
   "url": "https://www.crowe.com/ae/services/technology/technology-solutions-for-business-transformation-success"
  },
  {
-  "title": "Cygnus GRC Suite",
-  "url": "https://www.crowe.com/ae/services/technology/cygnusgrcsuite"
- },
- {
   "title": "Pioneering and Excellence",
   "url": "https://www.crowe.com/ae/services/crowe-pioneering-and-excellence-consulting"
  },
@@ -182,5 +178,13 @@
  {
   "title": "Cyber Threat Management",
   "url": "https://www.crowe.com/ae/services/technology/cyber-threat-management"
+ },
+ {
+  "title": "Trademark Registration",
+  "url": "https://www.crowe.com/ae/services/advisory/intellectual-property/trademark"
+ },
+ {
+  "title": "Human Capital Advisory",
+  "url": "https://www.crowe.com/ae/services/advisory/human-capital-advisory"
  }
 ]
