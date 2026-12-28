@@ -84,10 +84,6 @@
   "url": "https://www.linklaters.com/services/islamic-finance"
  },
  {
-  "title": "Legal Operations",
-  "url": "https://www.linklaters.com/services/legal-operations"
- },
- {
   "title": "Litigation",
   "url": "https://www.linklaters.com/services/litigation"
  },
@@ -214,5 +210,9 @@
  {
   "title": "Telecoms, Media and Business Services",
   "url": "https://www.linklaters.com/sectors/telecoms-media-and-business-services"
+ },
+ {
+  "title": "Alternative Legal Services",
+  "url": "https://www.linklaters.com/services/alternative-legal-services"
  }
 ]
